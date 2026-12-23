@@ -42,6 +42,10 @@ Copy [`templates/exe-release.yml`](templates/exe-release.yml) to `.github/workfl
 
 Publish a version tag that starts with `v`, such as `v1.2.3`. GitHub then builds a Windows `.exe`, runs it once, and attaches it to that version's release. You can also open the Actions tab in your project and click **Run workflow**.
 
+## Who makes this
+
+Built by [AgentHive Inc](https://agenthiveinc.com/github-repo-to-windows-exe/?utm_source=github&utm_medium=readme&utm_campaign=repo-to-exe). If you want a working AI prototype for your business, see [First Deploy](https://firstdeploy.ai/?utm_source=github&utm_medium=readme&utm_campaign=repo-to-exe).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
